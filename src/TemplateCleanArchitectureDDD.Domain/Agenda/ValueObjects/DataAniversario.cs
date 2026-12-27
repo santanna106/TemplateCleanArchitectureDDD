@@ -23,8 +23,8 @@ public sealed class DataAniversario : ValueObject
     {
         yield return Data;
     }
-    public string FormatarEndereco()
+    public string FormatarDataDeAniversario()
     {
-        return $"Data de Aniversário: {Data.Day} / {Data.Month} / {Data.Year}";
+        return $"{Data.Day} / {Data.Month} / {Data.Year}";
     }
 }

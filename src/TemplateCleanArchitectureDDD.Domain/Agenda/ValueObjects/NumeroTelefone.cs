@@ -40,8 +40,8 @@ public sealed class NumeroTelefone : ValueObject
         yield return DDD;
         yield return Numero;
     }
-    public string FormatarEndereco()
+    public string FormatarNumero()
     {
-        return $"{DDD}, {Numero}";
+        return $"({DDD}) - {Numero}";
     }
 }
