@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/TemplateCleanArchitectureDDD.API/TemplateCleanArchitectureDDD.API.csproj" />
+  <Project Path="src/TemplateCleanArchitectureDDD.Application/TemplateCleanArchitectureDDD.Application.csproj" />
+  <Project Path="src/TemplateCleanArchitectureDDD.Domain/TemplateCleanArchitectureDDD.Domain.csproj" />
+  <Project Path="src/TemplateCleanArchitectureDDD.Infrastructure/TemplateCleanArchitectureDDD.Infrastructure.csproj" />
+</Solution>
